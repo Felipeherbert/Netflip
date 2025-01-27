@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhes do Filme - Título, elenco, sinopse e mais.">
+    <title>Detalhes do Filme</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background: linear-gradient(45deg, #000000, #003cff);
+        }
+        header {
+            background: linear-gradient(45deg, #000000, #003cff);
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #2701ff;
+        }
+        header h1 {
+            margin: 0;
+            color: #ffffff;
+        }
+        .container {
+            display: flex;
+            flex: 1;
+        }
+        nav {
+            width: 170px;
+            padding: 10px;
+            background: linear-gradient(45deg, #ffffff, #003cff);
+            border-right: 1px solid #003cff;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            margin-bottom: 8px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        main {
+            flex: 1;
+            padding: 20px;
+            background-image: linear-gradient(45deg, #ffffff, #003cff);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        footer {
+            color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            background-image: linear-gradient(45deg, #ff0000, #003cff);
+            border-top: 1px solid #003cff;
+        }
+        .buttons {
+            margin-top: 10px;
+        }
+        .buttons button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff; 
+            color: #ffffff;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 0 5px;
+            transition: background-color 0.3s ease;
+        }
+        .buttons button:hover {
+            background-color: #0056b3; 
+        }
+        .details {
+            width: 100%;
+            max-width: 800px;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            gap: 20px;
+        }
+        .details img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+        }
+        .details div {
+            flex: 1;
+        }
+        .details p {
+            margin: 10px 0;
+        }
+        .details strong {
+            color: #003cff;
+        }
+        button:focus {
+            outline: 3px solid #ff0000;
+        }
+        .categories {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .categories a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #000000;
+            font-weight: bold;
+        }
+        .categories a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="C:\Users\felip\Documents\Projeto Web\img\Captura de tela 2025-01-03 100546.png" alt="Minha Foto" width="850" height="500">
+    </header>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="paginaPrincipal.html">Principal</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+                <li><a href="traillers.html">Trailers</a></li>
+                <li><a href="trilhaSonora.html">Trilha Sonora</a></li>
+                <li><a href="contatos.html">Contatos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="categories">
+                <a href="animacao.html">Animação</a>
+                <a href="aventura.html">Aventura</a>
+                <a href="comedia.html">Comédia</a>
+            </div>
+            <div class="details">
+                <img src="https://i.pinimg.com/originals/6b/c3/c3/6bc3c37bc923b77f9578dbd3b35409fa.jpg" alt="Alice in Wonderland">
+                <div>
+                    <h2>Alice in Wonderland</h2>
+                    <p><strong>Diretor:</strong> Tim Burton</p>
+                    <p><strong>Elenco:</strong> Johnny Depp - Mia Wasikowska - Anne Hathaway - Helena Bonham Carter</p>
+                    <p><strong>Gênero:</strong> Fantasia</p>
+                    <p><strong>Censura:</strong> Livre</p>
+                    <p><strong>Tempo de duração:</strong> 108 min</p>
+                    <p><strong>Sinopse:</strong> Ainda garotinha, Alice Kingsleigh visitou um lugar mágico pela primeira vez e não tinha mais lembranças sobre o local a não ser em seus sonhos. Em uma festa da nobreza, a jovem vê um coelho branco. Alice o segue e cai em um buraco, indo parar em um mundo estranho: o País das Maravilhas. Lá, ela reencontra personagens que estavam guardados em sua memória através dos sonhos.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <p>&copy; Felipe Herbert Couto Heleno - Trabalho Acadêmico - 2º Ano - 2025</p>
+        <div class="buttons">
+            <button onclick="window.location.href='paginadeLogin.html'" class="btn-back">Voltar para Login</button>
+            <button onclick="window.location.href='cadastroFormulario.html'" class="btn-back">Voltar para Cadastro</button>
+        </div>
+    </footer>
+</body>
+</html>
