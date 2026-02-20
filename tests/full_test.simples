@@ -1,0 +1,12 @@
+// This is a line comment
+/* This is a
+   block comment */
+int a = 42;
+float b = 2.5e10;
+float c = 1.2E-3;
+string s = "Hello, \"World\"!";
+if (a == 42 && b > 1.0 || !false) {
+    while (true) {
+        return 0;
+    }
+}
